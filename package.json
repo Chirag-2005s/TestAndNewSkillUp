@@ -1,0 +1,27 @@
+{
+  "name": "test-backend",
+  "version": "1.0.0",
+  "description": "this is a backend file and multiple task and logic test with backend and server side",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "author": "chirag",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "ejs": "^7.0.1",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.7.0",
+    "express-status-monitor": "^1.3.4",
+    "jsonwebtoken": "^9.0.3",
+    "mongodb": "^7.5.0",
+    "mongoose": "^9.9.1",
+    "multer": "^2.4.0",
+    "nodemon": "^3.1.14",
+    "prom-client": "^15.1.3"
+  }
+}
